@@ -1,0 +1,2 @@
+convert = input("Enter the words which you want to convert to lowercase.")
+print(convert.lower())
